@@ -35,39 +35,41 @@ I designed the star schema used as the foundation of the data warehouse:
 
 Fact Table:
 
-Shipping Transactions
+-Shipping Transactions
 
-Dimension Tables:
+-Dimension Tables:
 
-Calendar_Dim
+-Calendar_Dim
 
-Location_Dim
+-Location_Dim
 
-Item_Dim
+-Item_Dim
+<img width="828" height="378" alt="image" src="https://github.com/user-attachments/assets/732ac4a3-07d8-4e2b-bf09-8738b1d29356" />
+
 
 The schema was optimized to:
 
-Minimize complexity
+-Minimize complexity
 
-Improve query performance
+-Improve query performance
 
-Support scalable reporting
+-Support scalable reporting
 
-Enable efficient analytical queries
+-Enable efficient analytical queries
 
 🗄️ SQL Server Data Warehouse (ShippingDWH)
 
 Implemented using Microsoft SQL Server:
 
-Created all tables from schema design
+-Created all tables from schema design
 
-Implemented primary keys & foreign keys
+-Implemented primary keys & foreign keys
 
-Applied indexing strategies for performance
+-Applied indexing strategies for performance
 
-Enforced data integrity constraints
+-Enforced data integrity constraints
 
-Validated relational consistency
+-Validated relational consistency
 
 🔄 ETL Pipeline (Extract, Transform, Load)
 
